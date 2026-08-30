@@ -15,7 +15,7 @@ const otpEmailTemplate = (name, email, otp) => `<!DOCTYPE html>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Your Verification Code - MotoLab PitShop</title>
+    <title>Your Verification Code - Classic Optics</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -104,7 +104,7 @@ const otpEmailTemplate = (name, email, otp) => `<!DOCTYPE html>
 </head>
 <body>
     <div class="header">
-        <div class="logo">MotoLab PitShop</div>
+        <div class="logo">Classic Optics</div>
     </div>
     <div class="content">
         <h1>Verification Code</h1>
@@ -123,22 +123,22 @@ const otpEmailTemplate = (name, email, otp) => `<!DOCTYPE html>
             <strong>Security Notice:</strong> If you didn't request this code, please ignore this email or contact support immediately. Never share this code with anyone.
         </div>
         
-        <p>Once verified, you'll have full access to your MotoLab PitShop account and can start shopping for premium motorcycle parts, accessories, and apparel.</p>
+        <p>Once verified, you'll have full access to your Classic Optics account and can start shopping for premium eyewear, accessories, and apparel.</p>
     </div>
     <div class="footer">
-        <p>This email was sent to ${email}. If you have any questions, please contact our support team at support@motolabpitshop.com</p>
-        <p>© 2025 MotoLab PitShop. All rights reserved.</p>
+        <p>This email was sent to ${email}. If you have any questions, please contact our support team at support@classicoptics.com</p>
+        <p>© 2025 Classic Optics. All rights reserved.</p>
     </div>
 </body>
 </html>`;
 
 export const sendOtpEmail = async (name, to, otp) => {
   try {
-    const subject = "Your Verification Code - MotoLab PitShop";
+    const subject = "Your Verification Code - Classic Optics";
     const htmlContent = otpEmailTemplate(name, to, otp);
 
     await transporter.sendMail({
-      from: `MotoLab PitShop <${process.env.NODEMAILER_USER_EMAIL}>`,
+      from: `Classic Optics <${process.env.NODEMAILER_USER_EMAIL}>`,
       to,
       subject,
       html: htmlContent,

@@ -15,7 +15,7 @@ const adminEmailTemplate = (name, email, customMessage = "") => `<!DOCTYPE html>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Message from MotoLab PitShop</title>
+    <title>Message from Classic Optics</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -83,7 +83,7 @@ const adminEmailTemplate = (name, email, customMessage = "") => `<!DOCTYPE html>
 </head>
 <body>
     <div class="header">
-        <div class="logo">MotoLab PitShop</div>
+        <div class="logo">Classic Optics</div>
     </div>
     <div class="content">
         <h1>Hello, ${name}!</h1>
@@ -109,12 +109,12 @@ const adminEmailTemplate = (name, email, customMessage = "") => `<!DOCTYPE html>
         </div>
         
         <center>
-            <a href="https://motolabpitshop.com/shop" class="button">VISIT OUR SHOP</a>
+            <a href="https://classicoptics.com/shop" class="button">VISIT OUR SHOP</a>
         </center>
     </div>
     <div class="footer">
-        <p>This email was sent to ${email}. If you have any questions, please contact our support team at support@motolabpitshop.com</p>
-        <p>© 2025 MotoLab PitShop. All rights reserved.</p>
+        <p>This email was sent to ${email}. If you have any questions, please contact our support team at support@classicoptics.com</p>
+        <p>© 2025 Classic Optics. All rights reserved.</p>
     </div>
 </body>
 </html>`;
@@ -124,7 +124,7 @@ export const sendAdminEmail = async (name, to, subject, messageFromAdmin = "") =
         const htmlContent = adminEmailTemplate(name, to, messageFromAdmin);
 
         await transporter.sendMail({
-            from: `MotoLab PitShop <${process.env.NODEMAILER_USER_EMAIL}>`,
+            from: `Classic Optics <${process.env.NODEMAILER_USER_EMAIL}>`,
             to,
             subject,
             html: htmlContent,

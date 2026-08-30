@@ -1,6 +1,6 @@
-# MotoLabPitShop API
+# ClassicOptics API
 
-A robust Express.js backend API for MotoLabPitShop - providing authentication, order management, and admin functionalities.
+A robust Express.js backend API for ClassicOptics - providing authentication, order management, and admin functionalities.
 
 ## 🚀 Features
 
@@ -35,15 +35,15 @@ CLIENT_ID=your_google_client_id
 CLIENT_SECRET=your_google_client_secret
 DEV_FRONTEND_URL=http://localhost:3000
 SESSION_SECRET=your_session_secret
-MONGODB_URI=mongodb://localhost:27017/motolab
+MONGODB_URI=mongodb://localhost:27017/classicoptics
 ```
 
 ## 🛠️ Installation
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/yourusername/motolabpitshop-api.git
-   cd motolabpitshop-api
+   git clone https://github.com/yourusername/classicoptics-api.git
+   cd classicoptics-api
    ```
 
 2. Install dependencies
@@ -83,7 +83,7 @@ MONGODB_URI=mongodb://localhost:27017/motolab
 ## 🏗️ Project Structure
 
 ```
-motolabpitshop-api/
+classicoptics-api/
 ├── config/
 │   └── db.js              # Database connection
 ├── models/

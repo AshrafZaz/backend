@@ -19,7 +19,7 @@ const newOrderAdminTemplate = (
   <head>
       <meta charset="UTF-8">
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <title>New Order - MotoLab PitShop</title>
+      <title>New Order - Classic Optics</title>
       <style>
           body {
               font-family: Arial, sans-serif;
@@ -96,7 +96,7 @@ const newOrderAdminTemplate = (
   </head>
   <body>
       <div class="header">
-          <div class="logo">MotoLab PitShop</div>
+          <div class="logo">Classic Optics</div>
       </div>
       <div class="content">
           <h1>New Order Notification</h1>
@@ -120,14 +120,14 @@ const newOrderAdminTemplate = (
           </div>
           
           <center>
-              <a href="https://motolabpitshop.vercel.app/admin/orders" class="button">VIEW ORDER IN ADMIN PANEL</a>
+              <a href="https://classicoptics.vercel.app/admin/orders" class="button">VIEW ORDER IN ADMIN PANEL</a>
           </center>
           
           <p>Please process this order at your earliest convenience.</p>
       </div>
       <div class="footer">
           <p>This is an automated notification sent to administrators.</p>
-          <p>© ${new Date().getFullYear()} MotoLab PitShop. All rights reserved.</p>
+          <p>© ${new Date().getFullYear()} Classic Optics. All rights reserved.</p>
       </div>
   </body>
   </html>`;
@@ -137,7 +137,7 @@ export const sendNewOrderAdminEmail = async (
   customerName,
   customerEmail,
   adminEmail = process.env.ADMIN_EMAIL,
-  subject = `New Order #${orderNumber} - MotoLab PitShop`
+  subject = `New Order #${orderNumber} - Classic Optics`
 ) => {
   try {
     const htmlContent = newOrderAdminTemplate(
@@ -147,7 +147,7 @@ export const sendNewOrderAdminEmail = async (
     );
 
     await transporter.sendMail({
-      from: `MotoLab PitShop <${process.env.NODEMAILER_USER_EMAIL}>`,
+      from: `Classic Optics <${process.env.NODEMAILER_USER_EMAIL}>`,
       to: adminEmail,
       subject,
       html: htmlContent,

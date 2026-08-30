@@ -84,7 +84,7 @@ app.use("/api/get-key", (req, res) => {
 
 app.get("/", (req, res) => {
   console.log(`Someone said hi to our backend server.`);
-  res.send(`Classic optics server is live!`);
+  res.send(`This is ClassicOptics Backend server`);
 });
 
 (async () => {

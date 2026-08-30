@@ -18,7 +18,7 @@ const orderConfirmTemplate = (
   <head>
       <meta charset="UTF-8">
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <title>Order Confirmation - MotoLab PitShop</title>
+      <title>Order Confirmation - Classic Optics</title>
       <style>
           body {
               font-family: Arial, sans-serif;
@@ -100,7 +100,7 @@ const orderConfirmTemplate = (
   </head>
   <body>
       <div class="header">
-          <div class="logo">MotoLab PitShop</div>
+          <div class="logo">Classic Optics</div>
       </div>
       <div class="content">
           <h1>Order Confirmation</h1>
@@ -124,14 +124,14 @@ const orderConfirmTemplate = (
           </div>
           
           <center>
-              <a href="https://motolabpitshop.vercel.app/your-account" class="button">VIEW ORDER HISTORY</a>
+              <a href="https://classicoptics.vercel.app/your-account" class="button">VIEW ORDER HISTORY</a>
           </center>
           
-          <p>Thank you for shopping with MotoLab PitShop!</p>
+          <p>Thank you for shopping with Classic Optics!</p>
       </div>
       <div class="footer">
-          <p>This email was sent to ${email}. If you have any questions, please contact our support team at support@motolabpitshop.com</p>
-          <p>© ${new Date().getFullYear()} MotoLab PitShop. All rights reserved.</p>
+          <p>This email was sent to ${email}. If you have any questions, please contact our support team at support@classicoptics.com</p>
+          <p>© ${new Date().getFullYear()} Classic Optics. All rights reserved.</p>
       </div>
   </body>
   </html>`;
@@ -140,7 +140,7 @@ const orderConfirmTemplate = (
     customerName,
     orderNumber,
     email,
-    subject = `Your MotoLab PitShop Order Confirmation`
+    subject = `Your Classic Optics Order Confirmation`
   ) => {
     try {
       const htmlContent = orderConfirmTemplate(
@@ -150,7 +150,7 @@ const orderConfirmTemplate = (
       );
   
       await transporter.sendMail({
-        from: `MotoLab PitShop <${process.env.NODEMAILER_USER_EMAIL}>`,
+        from: `Classic Optics <${process.env.NODEMAILER_USER_EMAIL}>`,
         to: email,
         subject,
         html: htmlContent,

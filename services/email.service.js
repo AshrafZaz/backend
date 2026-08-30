@@ -15,7 +15,7 @@ const welcomeTemplate = (name, email) => `<!DOCTYPE html>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Welcome to MotoLab PitShop!</title>
+    <title>Welcome to Classic Optics!</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -83,11 +83,11 @@ const welcomeTemplate = (name, email) => `<!DOCTYPE html>
 </head>
 <body>
     <div class="header">
-        <div class="logo">MotoLab PitShop</div>
+        <div class="logo">Classic Optics</div>
     </div>
     <div class="content">
         <h1>Welcome, ${name}!</h1>
-        <p>Thanks for joining MotoLab PitShop, your one-stop destination for premium motorcycle parts, accessories, and apparel.</p>
+        <p>Thanks for joining Classic Optics, your one-stop destination for premium eyewear, accessories, and apparel.</p>
         <p>We've created an account for you with the email: <strong>${email}</strong></p>
         <div class="benefits">
             <div class="benefit">
@@ -108,12 +108,12 @@ const welcomeTemplate = (name, email) => `<!DOCTYPE html>
         </div>
         <p>Get ready to experience high-quality gear designed for riders who demand the best.</p>
         <center>
-            <a href="https://motolabpitshop.com/shop" class="button">SHOP NOW</a>
+            <a href="https://classicoptics.com/shop" class="button">SHOP NOW</a>
         </center>
     </div>
     <div class="footer">
-        <p>This email was sent to ${email}. If you have any questions, please contact our support team at support@motolabpitshop.com</p>
-        <p>© 2025 MotoLab PitShop. All rights reserved.</p>
+        <p>This email was sent to ${email}. If you have any questions, please contact our support team at support@classicoptics.com</p>
+        <p>© 2025 Classic Optics. All rights reserved.</p>
     </div>
 </body>
 </html>`;
@@ -123,7 +123,7 @@ export const sendWelcomeEmail = async (name, to, subject) => {
     const htmlContent = welcomeTemplate(name, to);
     
     await transporter.sendMail({
-      from: `MotoLab PitShop <${process.env.NODEMAILER_USER_EMAIL}>`,
+      from: `Classic Optics <${process.env.NODEMAILER_USER_EMAIL}>`,
       to,
       subject,
       html: htmlContent,

@@ -6,7 +6,7 @@ const transporter = nodemailer.createTransport(
         host: "smtp.gmail.com",
         port: 465,
         auth: {
-            user: "motolabpitshop@gmail.com",
+            user: "classicoptics@gmail.com",
             pass: "ovymisfdpsazybqw"
         }
     }
@@ -22,4 +22,4 @@ function sendMail(to, sub, msg) {
     console.log("Email Sent")
 }
 
-sendMail("motolabpitshop@gmail.com", "sub", "boom")
+sendMail("classicoptics@gmail.com", "sub", "boom")

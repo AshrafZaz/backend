@@ -28,7 +28,7 @@ const signup = async (req, res) => {
       isAdmin: "false",
     });
     await newUser.save();
-    await sendWelcomeEmail(fullName, email, "Welcome to MotoLab PitShop!");
+    await sendWelcomeEmail(fullName, email, "Welcome to Classic Optics!");
     return res.status(200).json({ msg: "Success" });
   } catch (error) {
     console.log(`Error during signup from controller: ${error}`);
